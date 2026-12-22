@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -12,4 +12,12 @@
     <ProjectReference Include="..\Tyuiu.ReneDS.Sprint7.Project.V4.Lib\Tyuiu.ReneDS.Sprint7.Project.V4.Lib.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <PackageReference Include="WinForms.DataVisualization" Version="1.10.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="FormBook_RDS.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="FormReader_RDS.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="FormIssue_RDS.cs"><SubType>Form</SubType></Compile>
+  </ItemGroup>
 </Project>
